@@ -1,1 +1,1 @@
-LTTP AI Study "lttp-ai-online.streamlit.app"
+LTTP AI Study - "lttp-ai-online.streamlit.app"
