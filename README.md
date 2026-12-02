@@ -26,3 +26,4 @@ Lưu ý: Khi tải xuống nhớ tải toàn bộ thư mục kèm file sha256 đ
 Phần mềm A.I online hỗ trợ các tác vụ từ cơ bản đến nâng cao. Trải nghiệm hoàn toàn miễn phí tại link "https://lttp-ai-online.streamlit.app/"
 
 ## Tác giả: Lê Trần Thiên Phát (15/10/2013)
+## Xem thêm toàn bộ các phần mềm khác tại link "https://github.com/letranthienphat/LTTP-software-Information/blob/main/README.md"
