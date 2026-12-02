@@ -1,4 +1,4 @@
-WEB GO — Trình duyệt của người làm chủ dữ liệu
+# WEB GO — Trình duyệt của người làm chủ dữ liệu
 
 WEB GO không chạy đua với Chrome hay Edge ở số lượng extension. Nó được xây dựng quanh một triết lý khác: tốc độ tuyệt đối, quyền riêng tư mặc định, khả năng tùy biến sâu, và quyền sở hữu dữ liệu hoàn toàn thuộc về bạn. Mỗi dòng code trong WEB GO đều phục vụ một mục đích cụ thể, không có gì bị giấu sau những lớp UI bóng bẩy.
 
