@@ -2,7 +2,7 @@
 
 WEB GO không chạy đua với Chrome hay Edge ở số lượng extension. Nó được xây dựng quanh một triết lý khác: tốc độ tuyệt đối, quyền riêng tư mặc định, khả năng tùy biến sâu, và quyền sở hữu dữ liệu hoàn toàn thuộc về bạn. Mỗi dòng code trong WEB GO đều phục vụ một mục đích cụ thể, không có gì bị giấu sau những lớp UI bóng bẩy.
 
-Trái tim của WEB GO là hệ thống quản lý vòng đời tab tự động (Tab Lifecycle). Sau 30 giây không hoạt động, tab nền bị đóng băng (Frozen) — CPU về 0% nhưng nội dung vẫn nguyên trong RAM để mở tức thì. Sau 5 phút, tab chuyển sang Discarded — giải phóng toàn bộ RAM, chỉ giữ URL, tự tải lại khi bạn click. Bộ đếm thời gian được đánh chỉ mục lại mỗi khi đóng/mở/kéo thả tab, đảm bảo không tab nào bị đóng băng nhầm.
+Tính năng đặc biệt nhất của WEB GO là hệ thống quản lý vòng đời tab tự động (Tab Lifecycle). Sau 30 giây không hoạt động, tab nền bị đóng băng (Frozen) — CPU về 0% nhưng nội dung vẫn nguyên trong RAM để mở tức thì. Sau 5 phút, tab chuyển sang Discarded — giải phóng toàn bộ RAM, chỉ giữ URL, tự tải lại khi bạn click. Bộ đếm thời gian được đánh chỉ mục lại mỗi khi đóng/mở/kéo thả tab, đảm bảo không tab nào bị đóng băng nhầm.
 
 Tải xuống đa luồng 64 kết nối (Max-Speed Downloader). WEB GO kiểm tra header Accept-Ranges, chia file thành 64 phần và tải song song bằng 64 thread — nhanh gấp 5–20 lần tải thường với file lớn. Cơ chế theo dõi lock-free, retry backoff lũy tiến, fallback một luồng nếu server không hỗ trợ. Download Manager riêng (Ctrl+J) hiển thị tiến độ từng file.
 
@@ -27,3 +27,4 @@ Phần mềm A.I online hỗ trợ các tác vụ từ cơ bản đến nâng ca
 
 ## Tác giả: Lê Trần Thiên Phát (15/10/2013)
 ## Xem thêm toàn bộ các phần mềm khác tại link "site:letranthienphat.github.io/lttp-software-information"
+### Xem video giới thiệu tại: https://youtu.be/VgWkDEPFUbI
