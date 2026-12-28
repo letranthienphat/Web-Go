@@ -28,3 +28,4 @@ Phần mềm A.I online hỗ trợ các tác vụ từ cơ bản đến nâng ca
 ## Tác giả: Lê Trần Thiên Phát (15/10/2013)
 ## Xem thêm toàn bộ các phần mềm khác tại link "site:letranthienphat.github.io/lttp-software-information"
 ### Xem video giới thiệu tại: https://youtu.be/VgWkDEPFUbI
+### Hiện tại đang thử nghiệm app chạy trên điện thoại.
