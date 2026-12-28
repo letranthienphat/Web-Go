@@ -1,1 +1,2 @@
-LTTP AI Study - "lttp-ai-online.streamlit.app"
+Zenybyte AI Study - "zenybyte-ai-study.streamlit.app"
+Zenybyte Messenger - "zenybyte-messenger.streamlit.app"
